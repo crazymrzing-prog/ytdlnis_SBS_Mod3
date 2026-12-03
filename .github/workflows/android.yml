@@ -9,6 +9,7 @@ on:
   push:
     branches:
       - "**"
+  workflow_dispatch:
   workflow_call:
 
 jobs:
